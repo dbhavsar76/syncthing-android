@@ -27,6 +27,7 @@ import dagger.Component;
 public interface DaggerComponent {
     void inject(AppConfigReceiver appConfigReceiver);
     void inject(DeviceActivity activity);
+    void inject(com.nutomic.syncthingandroid.device.DeviceActivity activity);
     void inject(DeviceListFragment fragment);
     void inject(EventProcessor eventProcessor);
     void inject(FolderActivity activity);

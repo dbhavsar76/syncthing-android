@@ -216,6 +216,13 @@ public class DeviceListFragment extends ListFragment implements SyncthingService
             startActivity(intent);
             return true;
         }
+        // TODO: replace in the button above and remove the extra button
+        if (item.getItemId() == R.id.add_device_new) {
+            Intent intent = new Intent(getActivity(), com.nutomic.syncthingandroid.device.DeviceActivity.class)
+                    .putExtra(com.nutomic.syncthingandroid.device.DeviceActivity.EXTRA_IS_CREATE, true);
+            startActivity(intent);
+            return true;
+        }
         return super.onOptionsItemSelected(item);
     }
 

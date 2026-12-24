@@ -8,5 +8,10 @@
         android:icon="@drawable/btn_add_device"
         android:title="@string/add_device"
         app:showAsAction="always|withText" />
+    <item
+        android:id="@+id/add_device_new"
+        android:icon="@drawable/btn_add_device"
+        android:title="@string/add_device"
+        app:showAsAction="always|withText" />
 
 </menu>

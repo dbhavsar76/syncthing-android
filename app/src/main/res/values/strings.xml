@@ -349,6 +349,9 @@
     <!-- Setting title -->
     <string name="name">Name</string>
 
+    <!-- Used for device and folder group field -->
+    <string name="group">Group</string>
+
     <!-- Setting title -->
     <string name="folders">Folders</string>
 
